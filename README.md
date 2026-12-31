@@ -1,6 +1,8 @@
-# Good Luck Supply 2027 — Keepsake
+# Good Luck Supply 2027 — Keepsake 1.4
 
 [Play online](https://meldi0.github.io/good-luck-supply-2027/) · [Download the project](https://github.com/Meldi0/good-luck-supply-2027/raw/refs/heads/main/source.zip)
+
+Arrange seven stems in a hand-tied 3D bouquet with layered tulips, daisies and sunflowers. Rotate it and save a postcard from your chosen angle.
 
 Collect twelve capsule gifts, turn the miniatures in 3D, arrange a bouquet and make a photo card with Pip. Photos are processed locally. Look for the extra stamp after the fireworks.
 
