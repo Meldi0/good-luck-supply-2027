@@ -1,9 +1,9 @@
-# Good Luck Supply 2027 — Festival
+# Good Luck Supply 2027 — Keepsake
 
-An interactive New Year capsule gift experience. Collect all twelve gifts to reach the rooftop fireworks finale.
+[Play online](https://meldi0.github.io/good-luck-supply-2027/) · [Download the project](https://github.com/Meldi0/good-luck-supply-2027/raw/refs/heads/main/source.zip)
 
-The standalone index.html includes the graphics, interactions and soundtrack. No installation is required. Open it directly in a modern browser or use GitHub Pages.
+Collect twelve capsule gifts, turn the miniatures in 3D, arrange a bouquet and make a photo card with Pip. Photos are processed locally. Look for the extra stamp after the fireworks.
 
-The source archive contains the modular JavaScript, CSS, artwork and build scripts. Extract it and run node tasks.cjs build from the extracted folder. The production output is dist/index.html and dist/assets.
+Open index.html directly to play offline. To edit the app, extract source.zip and run node tasks.cjs build with Node 24. The output is dist/index.html with dist/assets. Run node single.cjs to bundle the app as one HTML file.
 
-Artwork was created for this project. The soundtrack was supplied by the project owner. No third-party artwork is included in the build. Third-party music rights remain with their respective owners.
+The artwork was made for this project. The soundtrack was supplied by the project owner. Music rights remain with the respective rights holders.
